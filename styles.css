@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ccee66;
+    color: white;
+    padding: 20px 160px;
+    height: 100vh;
+    overflow: hidden;
+    font-family: "Noto Sans", sans-serif;
+}
+
+
+
+
+body::before {
+    content: '';
+    background: #2b2a2a;
+    width: 100%;
+    height: 120%;
+    position: absolute;
+    top: 0;
+    left: -820px;
+    transform: rotate(-70deg);
+
+
+}
+
+body::after {
+
+    content: 'Nike';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    font-size: 250px;
+    opacity: 0.5;
+}
+
+
+.logo-nike {
+    width: 80px;
+
+}
+
+h4 {
+    font-size: 30px;
+
+}
+
+h1 {
+    font-size: 80px;
+
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.link {
+
+    background-color: #a3be52;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: black;
+    cursor: pointer;
+}
+
+.link:hover {
+    background-color: #acd83d;
+    transition: 0.6s;
+
+
+}
+
+.nike1 {
+    width: 800px;
+    transform: rotate(-25deg);
+}
+
+.caixapai {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75%;
+    position: relative;
+    z-index: 1;
+
+}
+
+.caixatexto {
+    max-width: 500px;
+
+}
+
+.caixabotoes {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 10px;
+
+}
+
+
+.botaoes {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+   
+.botaoes:active{
+opacity: 0.6;
+
+}
+
+
+.verde {
+
+    background: #ccee66;
+
+
+}
+
+.rosa {
+   background:#ff9eb5 ; 
+}
+
+.azul {
+
+ background: #58cced ;  
+}
